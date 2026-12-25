@@ -1,0 +1,5 @@
+{
+  "name": "Back of the Head", "short_name": "Back of Head", "description": "Throw a ball around the whole Earth and hit yourself in the back of the head.",
+  "id": "/back-of-the-head/", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0d1420", "theme_color": "#0d1420", "categories": ["games"],
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }, { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }]
+}
