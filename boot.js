@@ -5,7 +5,7 @@
   function done() { if (live || window.NOGL) return; live = true; fail.hidden = true; root.classList.add('live'); }
   function show(text) { if (live || !fail.hidden) return; d.getElementById('why').textContent = text; fail.hidden = false; }
   window.PROGRESS = function (p) {
-    at = Math.max(at, Math.min(1, +p || 0)); bar.style.transform = 'scaleX(' + at + ')';
+    at = Math.max(at, Math.min(1, +p || 0)); bar.style.transform = 'scaleX(' + at + ')'; bar.className = at < .6 ? 'busy' : '';
     if (at >= 1) requestAnimationFrame(done);
   };
   d.getElementById('retry').onclick = function () { location.reload(); };
